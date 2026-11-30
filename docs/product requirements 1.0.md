@@ -35,7 +35,7 @@ Become the API quality intelligence platform that helps engineering organization
 
 ## 1.2 Product Positioning
 
-**An enterprise API quality intelligence platform that turns API contract testing results from CI/CD pipelines into organization-wide visibility and actionable insights.**
+**An enterprise API quality intelligence platform that turns API Contract Validation and Spec Conformance results from CI/CD pipelines into organization-wide visibility and actionable insights.**
 
 This is not intended to be another API development client or generic test-reporting platform.
 
@@ -61,7 +61,7 @@ Components:
 - React/TypeScript frontend.
 - API testing and scenario execution.
 - OpenAPI import and validation.
-- Contract/conformance testing.
+- Contract Validation and Spec Conformance.
 - Local execution reports.
 - CI/CD integration.
 - Public Enterprise API integration contract.
